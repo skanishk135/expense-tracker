@@ -1,0 +1,22 @@
+test,passed,detail
+T1  SQL monthly net spend == Python monthly net spend (12 months),True,max diff = 0.0000
+T2  Independent hand-rolled recompute (3 sample months) == pipeline,True,"{'2026-02': 19452.71, '2026-06': 19613.6, '2026-11': 31848.44}"
+T3  No duplicate txn_id in clean fact table,True,723 unique ids
+T4  Unresolvable rows are labelled 'Uncategorised' (none NULL),True,6 unresolved rows
+T4b Blank categories recovered from merchant lookup,True,31 inferred
+T5  EXPENSE > 0 and REFUND < 0 for every row,True,705 exp / 18 refunds
+T5b Net = Gross + Refunds,True,net 429530.35 = 435009.83 + (-5479.48)
+T6  Month-end (last-day) transactions stay in their own month,True,12 month-end orders checked
+T6b 1st-of-month transactions land in the new month,True,11 rows
+T6c Rent paid on 31-Jan for Feb is counted in January (cash-basis rule),True,Jan rent = 18000.0
+T7a Every surviving row has the TRUE date,True,723 rows compared
+T7b Surviving amounts equal truth (sign + symbol repair); only source-rounded rows differ,True,"718 exact, 5 differ only because the raw export was rounded to whole rupees (total drift Rs +0.24)"
+T7c Only the 3 rows with missing amounts are unrecoverable,True,lost value = 4740.06
+T7d Category accuracy vs truth,True,100.00% (0 wrong of 723)
+T8  All foreign keys resolve,True,
+T8b dim_date covers 365 consecutive days,True,
+T8c Expected Oracle load counts (13 / 5 / 365 / 144 / 723),True,"(13, 5, 365, 144, 723)"
+T9  Budget status (SQL path) == independent pandas path for all 144 month-category pairs,True,
+T9b At least one BREACH is flagged (budget alerting works),True,"26 breaches, 52 warnings"
+T10 Large genuine purchases are flagged AND retained,True,"4 flagged, max 52000"
+T10b Normal fluctuating bills (electricity) are NOT flagged as outliers,True,0 false positives

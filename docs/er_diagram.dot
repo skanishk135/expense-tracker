@@ -1,0 +1,45 @@
+digraph ER {
+  rankdir=LR; fontname="Helvetica"; node [shape=plaintext fontname="Helvetica" fontsize=10]; edge [fontname="Helvetica" fontsize=9 color="#1F3A5F"];
+  fact [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1F3A5F"><font color="white"><b>FACT_EXPENSE</b></font></td></tr>
+    <tr><td align="left"><b>PK</b> txn_id</td></tr>
+    <tr><td align="left"><b>FK</b> date_key</td></tr>
+    <tr><td align="left"><b>FK</b> category_id</td></tr>
+    <tr><td align="left"><b>FK</b> mode_id</td></tr>
+    <tr><td align="left">merchant, description</td></tr>
+    <tr><td align="left">txn_type  (EXPENSE | REFUND)</td></tr>
+    <tr><td align="left">amount  (signed; refund &lt; 0)</td></tr>
+    <tr><td align="left">category_source, is_outlier</td></tr></table>>];
+  date [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#2A9D8F"><font color="white"><b>DIM_DATE</b></font></td></tr>
+    <tr><td align="left"><b>PK</b> date_key (YYYYMMDD)</td></tr>
+    <tr><td align="left">full_date, year, quarter</td></tr>
+    <tr><td align="left">month_num, month_name</td></tr>
+    <tr><td align="left">month_start, year_month</td></tr>
+    <tr><td align="left">day_name, is_weekend</td></tr>
+    <tr><td align="left">is_month_end</td></tr></table>>];
+  cat [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#2A9D8F"><font color="white"><b>DIM_CATEGORY</b></font></td></tr>
+    <tr><td align="left"><b>PK</b> category_id</td></tr>
+    <tr><td align="left">category_name (unique)</td></tr>
+    <tr><td align="left">is_fixed_cost</td></tr></table>>];
+  mode [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#2A9D8F"><font color="white"><b>DIM_PAYMENT_MODE</b></font></td></tr>
+    <tr><td align="left"><b>PK</b> mode_id</td></tr>
+    <tr><td align="left">payment_mode (unique)</td></tr></table>>];
+  bud [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#F4A261"><b>BUDGET</b></td></tr>
+    <tr><td align="left"><b>PK</b> budget_month + category_id</td></tr>
+    <tr><td align="left"><b>FK</b> category_id</td></tr>
+    <tr><td align="left">budget_amount</td></tr></table>>];
+  alert [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#E63946"><font color="white"><b>BUDGET_ALERT</b> (written by PL/SQL)</font></td></tr>
+    <tr><td align="left"><b>PK</b> alert_id (identity)</td></tr>
+    <tr><td align="left"><b>FK</b> category_id</td></tr>
+    <tr><td align="left">budget_month, budget_amount</td></tr>
+    <tr><td align="left">spent_amount, pct_used</td></tr>
+    <tr><td align="left">status (OK | WARNING | BREACH)</td></tr></table>>];
+  date -> fact [label="1 : N"]; cat -> fact [label="1 : N"]; mode -> fact [label="1 : N"];
+  cat -> bud [label="1 : N"]; cat -> alert [label="1 : N"];
+  bud -> alert [style=dashed label="PL/SQL writes" constraint=false];
+}

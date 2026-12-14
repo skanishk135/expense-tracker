@@ -1,0 +1,14 @@
+category_id,category_name,is_fixed_cost
+1,Rent,1
+2,Food & Dining,0
+3,Groceries,0
+4,Transport,0
+5,Utilities,1
+6,Education,0
+7,Entertainment,0
+8,Shopping,0
+9,Health,0
+10,Travel,0
+11,Subscriptions,1
+12,Miscellaneous,0
+13,Uncategorised,0

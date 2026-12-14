@@ -1,0 +1,21 @@
+{
+  "raw_rows": 740,
+  "exact_duplicate_rows_removed": 14,
+  "duplicate_txn_id_removed": 0,
+  "non_iso_date_formats_fixed": 217,
+  "unparseable_dates_dropped": 0,
+  "amount_text_with_symbols_fixed": 17,
+  "missing_amount_dropped": 3,
+  "sign_errors_corrected": 4,
+  "category_case_or_typo_fixed": 34,
+  "blank_or_uncategorised_rows": 37,
+  "category_inferred_from_merchant": 31,
+  "category_left_uncategorised": 6,
+  "payment_mode_missing_filled": 12,
+  "outliers_flagged_kept": 4,
+  "refund_rows": 18,
+  "orphan_refunds": 0,
+  "clean_rows": 723,
+  "rows_removed_total": 17,
+  "grand_total_net_spend": 429530.35
+}

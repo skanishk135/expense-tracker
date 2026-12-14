@@ -1,0 +1,724 @@
+txn_id,txn_date,description,category,amount,payment_mode,txn_type,merchant,category_source,is_outlier
+T000001,2025-12-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000056,2025-12-01,Gift Shop - miscellaneous,Miscellaneous,134.3,Cash,EXPENSE,Gift Shop,original,0
+T000020,2025-12-03,Haldiram's - food & dining,Food & Dining,202.42,Card,EXPENSE,Haldiram's,original,0
+T000055,2025-12-03,Mobile Recharge - miscellaneous,Miscellaneous,207.83,UPI,EXPENSE,Mobile Recharge,original,0
+T000031,2025-12-04,Uber - transport,Transport,234.97,UPI,EXPENSE,Uber,original,0
+T000002,2025-12-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000021,2025-12-05,Dominos - food & dining,Food & Dining,278.09,UPI,EXPENSE,Dominos,original,0
+T000052,2025-12-05,Laundry - miscellaneous,Miscellaneous,108.24,Card,EXPENSE,Laundry,original,0
+T000003,2025-12-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000023,2025-12-07,College Canteen - food & dining,Food & Dining,197.96,Net Banking,EXPENSE,College Canteen,original,0
+T000029,2025-12-07,Zepto - groceries,Groceries,204.51,UPI,EXPENSE,Zepto,original,0
+T000044,2025-12-07,Myntra - shopping,Shopping,2241.55,UPI,EXPENSE,Myntra,original,0
+T000050,2025-12-07,Coursera - education,Education,621.69,Cash,EXPENSE,Coursera,original,0
+T000036,2025-12-08,Uber - transport,Transport,163.67,UPI,EXPENSE,Uber,original,0
+T000045,2025-12-09,Flipkart - shopping,Shopping,742.3,Net Banking,EXPENSE,Flipkart,original,0
+T000048,2025-12-09,Stationery Store - education,Education,1020.09,UPI,EXPENSE,Stationery Store,original,0
+T000004,2025-12-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000006,2025-12-10,Haldiram's - food & dining,Food & Dining,349.0,UPI,EXPENSE,Haldiram's,original,0
+T000005,2025-12-12,Electricity bill,Utilities,552.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000016,2025-12-12,Zomato - food & dining,Food & Dining,383.66,Card,EXPENSE,Zomato,original,0
+T000032,2025-12-14,Metro Card Recharge - transport,Transport,107.06,Card,EXPENSE,Metro Card Recharge,inferred_from_merchant,0
+T000037,2025-12-14,Uber - transport,Transport,92.53,Card,EXPENSE,Uber,inferred_from_merchant,0
+T000054,2025-12-14,Barber - miscellaneous,Miscellaneous,163.59,UPI,EXPENSE,Barber,original,0
+T000010,2025-12-15,Haldiram's - food & dining,Food & Dining,117.96,UPI,EXPENSE,Haldiram's,original,0
+T000013,2025-12-15,Chai Point - food & dining,Food & Dining,340.99,UPI,EXPENSE,Chai Point,original,0
+T000027,2025-12-15,Zepto - groceries,Groceries,583.65,UPI,EXPENSE,Zepto,original,0
+T000035,2025-12-15,Rapido - transport,Transport,158.44,Card,EXPENSE,Rapido,original,0
+T000053,2025-12-15,Barber - miscellaneous,Miscellaneous,179.9,Card,EXPENSE,Barber,original,0
+T000009,2025-12-16,Zomato - food & dining,Food & Dining,151.56,UPI,EXPENSE,Zomato,original,0
+T000034,2025-12-16,Uber - transport,Transport,117.47,Cash,EXPENSE,Uber,inferred_from_merchant,0
+T000047,2025-12-17,City Clinic - health,Health,228.39,UPI,EXPENSE,City Clinic,original,0
+T000015,2025-12-19,Swiggy - food & dining,Food & Dining,430.83,UPI,EXPENSE,Swiggy,original,0
+T000022,2025-12-19,Dominos - food & dining,Food & Dining,246.24,Card,EXPENSE,Dominos,original,0
+T000046,2025-12-19,Apollo Pharmacy - health,Health,441.25,UPI,EXPENSE,Apollo Pharmacy,original,0
+T000018,2025-12-20,Chai Point - food & dining,Food & Dining,160.42,UPI,EXPENSE,Chai Point,original,0
+T000025,2025-12-20,Blinkit - groceries,Groceries,659.0,Cash,EXPENSE,Blinkit,original,0
+T000024,2025-12-21,Swiggy - food & dining,Food & Dining,307.97,Net Banking,EXPENSE,Swiggy,original,0
+T000017,2025-12-23,Chai Point - food & dining,Food & Dining,170.89,UPI,EXPENSE,Chai Point,original,0
+T000038,2025-12-23,Metro Card Recharge - transport,Transport,246.82,Net Banking,EXPENSE,Metro Card Recharge,original,0
+T000019,2025-12-25,Haldiram's - food & dining,Food & Dining,160.96,Unknown,EXPENSE,Haldiram's,original,0
+T000040,2025-12-25,Metro Card Recharge - transport,Transport,240.91,Card,EXPENSE,Metro Card Recharge,original,0
+T000042,2025-12-25,PVR Cinemas - entertainment,Entertainment,347.41,UPI,EXPENSE,PVR Cinemas,inferred_from_merchant,0
+T000041,2025-12-26,BookMyShow - entertainment,Entertainment,420.59,Cash,EXPENSE,BookMyShow,original,0
+T000007,2025-12-28,Swiggy - food & dining,Food & Dining,303.44,Cash,EXPENSE,Swiggy,original,0
+T000008,2025-12-28,College Canteen - food & dining,Food & Dining,151.57,UPI,EXPENSE,College Canteen,original,0
+T000026,2025-12-28,Local Kirana - groceries,Groceries,667.52,UPI,EXPENSE,Local Kirana,original,0
+T000028,2025-12-28,Blinkit - groceries,Groceries,314.91,Net Banking,EXPENSE,Blinkit,original,0
+T000039,2025-12-28,Petrol Pump - transport,Transport,208.59,Card,EXPENSE,Petrol Pump,original,0
+T000043,2025-12-28,BookMyShow - entertainment,Entertainment,695.03,Net Banking,EXPENSE,BookMyShow,original,0
+T000049,2025-12-28,Stationery Store - education,Education,347.2,UPI,EXPENSE,Stationery Store,original,0
+T000011,2025-12-30,Haldiram's - food & dining,Food & Dining,395.23,Cash,EXPENSE,Haldiram's,original,0
+T000012,2025-12-30,Chai Point - food & dining,Food & Dining,304.29,UPI,EXPENSE,Chai Point,original,0
+T000014,2025-12-30,Swiggy - food & dining,Food & Dining,105.1,UPI,EXPENSE,Swiggy,original,0
+T000030,2025-12-30,Uber - transport,Transport,62.94,UPI,EXPENSE,Uber,original,0
+T000033,2025-12-31,Metro Card Recharge - transport,Transport,186.45,Net Banking,EXPENSE,Metro Card Recharge,original,0
+T000057,2025-12-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000058,2025-12-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000059,2026-01-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000060,2026-01-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000087,2026-01-01,BigBasket - groceries,Groceries,735.03,Net Banking,EXPENSE,BigBasket,original,0
+T000111,2026-01-01,ATM Cash Withdrawal - miscellaneous,Miscellaneous,270.1,UPI,EXPENSE,ATM Cash Withdrawal,original,0
+T000066,2026-01-02,Zomato - food & dining,Food & Dining,98.8,Cash,EXPENSE,Zomato,original,0
+T000096,2026-01-02,Uber - transport,Transport,115.45,Cash,EXPENSE,Uber,original,0
+T000097,2026-01-02,Petrol Pump - transport,Transport,168.17,UPI,EXPENSE,Petrol Pump,original,0
+T000107,2026-01-04,RedBus - travel,Travel,1168.3,UPI,EXPENSE,RedBus,original,0
+T000061,2026-01-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000086,2026-01-05,BigBasket - groceries,Groceries,707.64,Net Banking,EXPENSE,BigBasket,original,0
+T000090,2026-01-05,Petrol Pump - transport,Transport,130.79,UPI,EXPENSE,Petrol Pump,original,0
+T000072,2026-01-06,Zomato - food & dining,Food & Dining,230.57,Card,EXPENSE,Zomato,inferred_from_merchant,0
+T000102,2026-01-06,Amazon - shopping,Shopping,909.95,Cash,EXPENSE,Amazon,original,0
+T000105,2026-01-06,Udemy - education,Education,1078.06,Net Banking,EXPENSE,Udemy,original,0
+T000062,2026-01-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000108,2026-01-07,Gift Shop - miscellaneous,Miscellaneous,241.24,Net Banking,EXPENSE,Gift Shop,original,0
+T000082,2026-01-08,Local Kirana - groceries,Groceries,387.06,Card,EXPENSE,Local Kirana,original,0
+T000110,2026-01-08,ATM Cash Withdrawal - miscellaneous,Miscellaneous,84.12,UPI,EXPENSE,ATM Cash Withdrawal,original,0
+T000084,2026-01-09,Blinkit - groceries,Groceries,329.32,UPI,EXPENSE,Blinkit,original,0
+T000063,2026-01-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000067,2026-01-10,College Canteen - food & dining,Food & Dining,301.85,Net Banking,EXPENSE,College Canteen,original,0
+T000080,2026-01-11,Chai Point - food & dining,Food & Dining,267.98,UPI,EXPENSE,Chai Point,original,0
+T000104,2026-01-11,1mg - health,Health,714.51,Card,EXPENSE,1mg,original,0
+T000112,2026-01-11,Mobile Recharge - miscellaneous,Miscellaneous,150.51,UPI,EXPENSE,Mobile Recharge,original,0
+T000064,2026-01-12,Electricity bill,Utilities,454.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000075,2026-01-12,Dominos - food & dining,Food & Dining,128.76,UPI,EXPENSE,Dominos,original,0
+T000076,2026-01-12,Haldiram's - food & dining,Food & Dining,269.66,UPI,EXPENSE,Haldiram's,original,0
+T000099,2026-01-12,Steam Games - entertainment,Entertainment,376.73,UPI,EXPENSE,Steam Games,original,0
+T000068,2026-01-13,Swiggy - food & dining,Food & Dining,120.15,UPI,EXPENSE,Swiggy,original,0
+T000106,2026-01-16,Stationery Store - education,Education,583.26,Net Banking,EXPENSE,Stationery Store,original,0
+T000089,2026-01-17,Petrol Pump - transport,Transport,263.9,UPI,EXPENSE,Petrol Pump,original,0
+T000091,2026-01-17,Auto Rickshaw - transport,Transport,172.8,UPI,EXPENSE,Auto Rickshaw,original,0
+T000093,2026-01-17,Auto Rickshaw - transport,Transport,139.47,UPI,EXPENSE,Auto Rickshaw,original,0
+T000095,2026-01-17,Auto Rickshaw - transport,Transport,268.09,Net Banking,EXPENSE,Auto Rickshaw,original,0
+T000703,2026-01-17,Misc cash payment,Uncategorised,350.0,Cash,EXPENSE,Cash Payment,unresolved,0
+T000109,2026-01-18,Barber - miscellaneous,Miscellaneous,139.74,Card,EXPENSE,Barber,inferred_from_merchant,0
+T000088,2026-01-19,BigBasket - groceries,Groceries,187.64,UPI,EXPENSE,BigBasket,original,0
+T000077,2026-01-20,Zomato - food & dining,Food & Dining,250.1,UPI,EXPENSE,Zomato,original,0
+T000071,2026-01-21,College Canteen - food & dining,Food & Dining,357.92,UPI,EXPENSE,College Canteen,original,0
+T000098,2026-01-21,Steam Games - entertainment,Entertainment,258.28,Net Banking,EXPENSE,Steam Games,original,0
+T000092,2026-01-24,Rapido - transport,Transport,212.37,UPI,EXPENSE,Rapido,original,0
+T000103,2026-01-24,Myntra - shopping,Shopping,454.7,Card,EXPENSE,Myntra,inferred_from_merchant,0
+T000070,2026-01-25,College Canteen - food & dining,Food & Dining,147.66,UPI,EXPENSE,College Canteen,original,0
+T000081,2026-01-26,Haldiram's - food & dining,Food & Dining,297.04,Card,EXPENSE,Haldiram's,original,0
+T000100,2026-01-26,Steam Games - entertainment,Entertainment,395.71,UPI,EXPENSE,Steam Games,original,0
+T000083,2026-01-27,Local Kirana - groceries,Groceries,253.74,UPI,EXPENSE,Local Kirana,original,0
+T000094,2026-01-27,Auto Rickshaw - transport,Transport,270.1,UPI,EXPENSE,Auto Rickshaw,original,0
+T000065,2026-01-28,Haldiram's - food & dining,Food & Dining,164.13,Card,EXPENSE,Haldiram's,original,0
+T000073,2026-01-28,Haldiram's - food & dining,Food & Dining,257.2,UPI,EXPENSE,Haldiram's,original,0
+T000074,2026-01-28,Zomato - food & dining,Food & Dining,297.26,Cash,EXPENSE,Zomato,original,0
+T000713,2026-01-28,Refund: Myntra - shopping,Shopping,-227.35,Card,REFUND,Myntra,original,0
+T000069,2026-01-30,Swiggy - food & dining,Food & Dining,219.65,Net Banking,EXPENSE,Swiggy,original,0
+T000078,2026-01-30,Zomato - food & dining,Food & Dining,148.07,UPI,EXPENSE,Zomato,original,0
+T000079,2026-01-30,Haldiram's - food & dining,Food & Dining,372.19,Card,EXPENSE,Haldiram's,original,0
+T000085,2026-01-30,DMart - groceries,Groceries,457.02,UPI,EXPENSE,DMart,original,0
+T000101,2026-01-31,Flipkart - shopping,Shopping,832.2,UPI,EXPENSE,Flipkart,original,0
+T000113,2026-01-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000114,2026-01-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000116,2026-01-31,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000115,2026-02-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000123,2026-02-01,Swiggy - food & dining,Food & Dining,140.71,UPI,EXPENSE,Swiggy,original,0
+T000137,2026-02-01,Zepto - groceries,Groceries,287.2,UPI,EXPENSE,Zepto,original,0
+T000139,2026-02-01,DMart - groceries,Groceries,628.79,UPI,EXPENSE,DMart,original,0
+T000145,2026-02-01,Ola - transport,Transport,148.13,UPI,EXPENSE,Ola,original,0
+T000148,2026-02-01,Ola - transport,Transport,95.9,UPI,EXPENSE,Ola,original,0
+T000143,2026-02-02,Auto Rickshaw - transport,Transport,180.04,Card,EXPENSE,Auto Rickshaw,original,0
+T000721,2026-02-02,Refund: Swiggy - food & dining,Food & Dining,-219.65,Net Banking,REFUND,Swiggy,original,0
+T000133,2026-02-03,Chai Point - food & dining,Food & Dining,154.48,UPI,EXPENSE,Chai Point,original,0
+T000136,2026-02-03,Zomato - food & dining,Food & Dining,312.48,Cash,EXPENSE,Zomato,original,0
+T000154,2026-02-03,BookMyShow - entertainment,Entertainment,554.4,Cash,EXPENSE,BookMyShow,original,0
+T000157,2026-02-03,Decathlon - shopping,Shopping,959.08,UPI,EXPENSE,Decathlon,original,0
+T000129,2026-02-04,Zomato - food & dining,Food & Dining,342.33,UPI,EXPENSE,Zomato,original,0
+T000138,2026-02-04,Zepto - groceries,Groceries,536.71,UPI,EXPENSE,Zepto,original,0
+T000117,2026-02-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000149,2026-02-05,Uber - transport,Transport,156.6,Net Banking,EXPENSE,Uber,original,0
+T000130,2026-02-06,Haldiram's - food & dining,Food & Dining,230.93,UPI,EXPENSE,Haldiram's,original,0
+T000153,2026-02-06,Bowling Arena - entertainment,Entertainment,142.61,UPI,EXPENSE,Bowling Arena,original,0
+T000118,2026-02-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000128,2026-02-08,Chai Point - food & dining,Food & Dining,350.77,Net Banking,EXPENSE,Chai Point,original,0
+T000131,2026-02-08,Chai Point - food & dining,Food & Dining,319.68,UPI,EXPENSE,Chai Point,inferred_from_merchant,0
+T000156,2026-02-09,Bowling Arena - entertainment,Entertainment,244.78,Net Banking,EXPENSE,Bowling Arena,original,0
+T000163,2026-02-09,Laundry - miscellaneous,Miscellaneous,151.74,UPI,EXPENSE,Laundry,original,0
+T000119,2026-02-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000126,2026-02-11,Dominos - food & dining,Food & Dining,219.53,Net Banking,EXPENSE,Dominos,original,0
+T000164,2026-02-11,Mobile Recharge - miscellaneous,Miscellaneous,163.29,Cash,EXPENSE,Mobile Recharge,original,0
+T000120,2026-02-12,Electricity bill,Utilities,890.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000140,2026-02-14,BigBasket - groceries,Groceries,603.11,UPI,EXPENSE,BigBasket,original,0
+T000147,2026-02-15,Petrol Pump - transport,Transport,164.91,UPI,EXPENSE,Petrol Pump,original,0
+T000162,2026-02-15,IRCTC - travel,Travel,1807.05,Cash,EXPENSE,IRCTC,original,0
+T000134,2026-02-16,Zomato - food & dining,Food & Dining,269.8,Card,EXPENSE,Zomato,original,0
+T000151,2026-02-16,Auto Rickshaw - transport,Transport,138.15,UPI,EXPENSE,Auto Rickshaw,original,0
+T000166,2026-02-16,Laundry - miscellaneous,Miscellaneous,318.82,UPI,EXPENSE,Laundry,original,0
+T000127,2026-02-17,Swiggy - food & dining,Food & Dining,149.54,Net Banking,EXPENSE,Swiggy,original,0
+T000152,2026-02-19,Metro Card Recharge - transport,Transport,213.16,Cash,EXPENSE,Metro Card Recharge,original,0
+T000125,2026-02-20,Swiggy - food & dining,Food & Dining,346.91,Cash,EXPENSE,Swiggy,original,0
+T000132,2026-02-20,College Canteen - food & dining,Food & Dining,129.81,Card,EXPENSE,College Canteen,original,0
+T000141,2026-02-21,Blinkit - groceries,Groceries,328.02,UPI,EXPENSE,Blinkit,original,0
+T000144,2026-02-21,Ola - transport,Transport,106.2,Card,EXPENSE,Ola,original,0
+T000121,2026-02-22,Swiggy - food & dining,Food & Dining,226.32,UPI,EXPENSE,Swiggy,original,0
+T000160,2026-02-22,Xerox Shop - education,Education,623.53,UPI,EXPENSE,Xerox Shop,original,0
+T000165,2026-02-22,Gift Shop - miscellaneous,Miscellaneous,170.96,Net Banking,EXPENSE,Gift Shop,original,0
+T000159,2026-02-23,Cult.fit - health,Health,609.24,UPI,EXPENSE,Cult.fit,original,0
+T000122,2026-02-24,College Canteen - food & dining,Food & Dining,268.55,UPI,EXPENSE,College Canteen,original,0
+T000124,2026-02-24,Chai Point - food & dining,Food & Dining,126.05,UPI,EXPENSE,Chai Point,inferred_from_merchant,0
+T000135,2026-02-25,Haldiram's - food & dining,Food & Dining,309.83,Cash,EXPENSE,Haldiram's,original,0
+T000161,2026-02-26,Xerox Shop - education,Education,1154.05,Net Banking,EXPENSE,Xerox Shop,original,0
+T000142,2026-02-27,Metro Card Recharge - transport,Transport,184.19,UPI,EXPENSE,Metro Card Recharge,original,0
+T000146,2026-02-28,Uber - transport,Transport,142.1,Cash,EXPENSE,Uber,original,0
+T000150,2026-02-28,Metro Card Recharge - transport,Transport,226.17,UPI,EXPENSE,Metro Card Recharge,original,0
+T000155,2026-02-28,Bowling Arena - entertainment,Entertainment,327.23,UPI,EXPENSE,Bowling Arena,original,0
+T000158,2026-02-28,Amazon - shopping,Shopping,1682.48,UPI,EXPENSE,Amazon,original,0
+T000167,2026-02-28,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000168,2026-02-28,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000169,2026-03-01,Swiggy - 1st of month,Food & Dining,289.0,Unknown,EXPENSE,Swiggy,original,0
+T000170,2026-03-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000184,2026-03-01,Swiggy - food & dining,Food & Dining,94.78,UPI,EXPENSE,Swiggy,original,0
+T000223,2026-03-01,Laundry - miscellaneous,Miscellaneous,217.27,UPI,EXPENSE,Laundry,original,0
+T000224,2026-03-01,Mobile Recharge - miscellaneous,Miscellaneous,173.78,Card,EXPENSE,Mobile Recharge,original,0
+T000716,2026-03-02,Refund: Amazon - shopping,Shopping,-1682.48,UPI,REFUND,Amazon,original,0
+T000210,2026-03-03,Ola - transport,Transport,305.78,UPI,EXPENSE,Ola,original,0
+T000192,2026-03-04,Dominos - food & dining,Food & Dining,357.06,UPI,EXPENSE,Dominos,original,0
+T000171,2026-03-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000183,2026-03-05,Chai Point - food & dining,Food & Dining,192.25,Net Banking,EXPENSE,Chai Point,original,0
+T000190,2026-03-05,Swiggy - food & dining,Food & Dining,172.92,UPI,EXPENSE,Swiggy,original,0
+T000199,2026-03-05,DMart - groceries,Groceries,315.51,Cash,EXPENSE,DMart,original,0
+T000206,2026-03-05,Uber - transport,Transport,173.91,Net Banking,EXPENSE,Uber,original,0
+T000211,2026-03-05,PVR Cinemas - entertainment,Entertainment,678.79,Card,EXPENSE,PVR Cinemas,original,0
+T000178,2026-03-06,Zomato - food & dining,Food & Dining,103.47,UPI,EXPENSE,Zomato,original,0
+T000193,2026-03-06,Dominos - food & dining,Food & Dining,316.81,Cash,EXPENSE,Dominos,original,0
+T000172,2026-03-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000191,2026-03-07,College Canteen - food & dining,Food & Dining,124.16,Net Banking,EXPENSE,College Canteen,original,0
+T000204,2026-03-07,Auto Rickshaw - transport,Transport,397.43,UPI,EXPENSE,Auto Rickshaw,original,0
+T000216,2026-03-07,Croma - shopping,Shopping,466.55,UPI,EXPENSE,Croma,original,0
+T000185,2026-03-08,Zomato - food & dining,Food & Dining,330.24,UPI,EXPENSE,Zomato,original,0
+T000702,2026-03-09,Data analytics certification,Education,8999.0,Card,EXPENSE,Coursera,original,1
+T000722,2026-03-09,Refund: Zomato - food & dining,Food & Dining,-103.47,UPI,REFUND,Zomato,original,0
+T000173,2026-03-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000177,2026-03-10,Zomato - food & dining,Food & Dining,252.74,UPI,EXPENSE,Zomato,original,0
+T000217,2026-03-10,City Clinic - health,Health,321.77,UPI,EXPENSE,City Clinic,original,0
+T000181,2026-03-11,Chai Point - food & dining,Food & Dining,135.21,UPI,EXPENSE,Chai Point,original,0
+T000227,2026-03-11,Barber - miscellaneous,Miscellaneous,161.9,Card,EXPENSE,Barber,original,0
+T000174,2026-03-12,Electricity bill,Utilities,488.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000189,2026-03-12,Zomato - food & dining,Food & Dining,269.79,UPI,EXPENSE,Zomato,original,0
+T000194,2026-03-13,Haldiram's - food & dining,Food & Dining,322.85,Net Banking,EXPENSE,Haldiram's,original,0
+T000179,2026-03-15,Dominos - food & dining,Food & Dining,81.94,UPI,EXPENSE,Dominos,original,0
+T000212,2026-03-15,BookMyShow - entertainment,Entertainment,195.21,Card,EXPENSE,BookMyShow,original,0
+T000214,2026-03-16,Amazon - shopping,Shopping,1203.47,UPI,EXPENSE,Amazon,original,0
+T000222,2026-03-16,MakeMyTrip - travel,Travel,626.81,Net Banking,EXPENSE,MakeMyTrip,original,0
+T000714,2026-03-16,Refund: Chai Point - food & dining,Food & Dining,-135.21,UPI,REFUND,Chai Point,original,0
+T000175,2026-03-17,Zomato - food & dining,Food & Dining,198.73,UPI,EXPENSE,Zomato,original,0
+T000213,2026-03-17,PVR Cinemas - entertainment,Entertainment,261.34,Card,EXPENSE,PVR Cinemas,original,0
+T000219,2026-03-19,Stationery Store - education,Education,2002.19,UPI,EXPENSE,Stationery Store,original,0
+T000226,2026-03-19,Laundry - miscellaneous,Miscellaneous,181.46,Card,EXPENSE,Laundry,original,0
+T000176,2026-03-20,Chai Point - food & dining,Food & Dining,152.66,UPI,EXPENSE,Chai Point,original,0
+T000186,2026-03-21,Dominos - food & dining,Food & Dining,88.26,UPI,EXPENSE,Dominos,original,0
+T000201,2026-03-21,Zepto - groceries,Groceries,425.22,UPI,EXPENSE,Zepto,original,0
+T000215,2026-03-21,Croma - shopping,Shopping,924.32,Card,EXPENSE,Croma,original,0
+T000180,2026-03-22,Swiggy - food & dining,Food & Dining,257.36,UPI,EXPENSE,Swiggy,original,0
+T000207,2026-03-22,Ola - transport,Transport,125.62,UPI,EXPENSE,Ola,original,0
+T000218,2026-03-22,City Clinic - health,Health,305.96,UPI,EXPENSE,City Clinic,original,0
+T000197,2026-03-23,Blinkit - groceries,Groceries,398.04,UPI,EXPENSE,Blinkit,original,0
+T000209,2026-03-23,Petrol Pump - transport,Transport,403.85,Net Banking,EXPENSE,Petrol Pump,original,0
+T000221,2026-03-24,MakeMyTrip - travel,Travel,1319.44,UPI,EXPENSE,MakeMyTrip,original,0
+T000726,2026-03-25,Refund: Zepto - groceries,Groceries,-425.22,UPI,REFUND,Zepto,original,0
+T000196,2026-03-26,Local Kirana - groceries,Groceries,363.16,UPI,EXPENSE,Local Kirana,original,0
+T000198,2026-03-26,Blinkit - groceries,Groceries,496.3,UPI,EXPENSE,Blinkit,original,0
+T000200,2026-03-26,DMart - groceries,Groceries,239.45,UPI,EXPENSE,DMart,original,0
+T000220,2026-03-26,Coursera - education,Education,1102.61,Cash,EXPENSE,Coursera,original,0
+T000182,2026-03-28,Swiggy - food & dining,Food & Dining,100.47,Cash,EXPENSE,Swiggy,original,0
+T000187,2026-03-28,Dominos - food & dining,Food & Dining,243.55,UPI,EXPENSE,Dominos,original,0
+T000195,2026-03-28,DMart - groceries,Groceries,325.08,Cash,EXPENSE,DMart,original,0
+T000203,2026-03-29,Rapido - transport,Transport,113.81,Card,EXPENSE,Rapido,original,0
+T000208,2026-03-29,Auto Rickshaw - transport,Transport,155.07,UPI,EXPENSE,Auto Rickshaw,original,0
+T000225,2026-03-29,ATM Cash Withdrawal - miscellaneous,Miscellaneous,204.79,Unknown,EXPENSE,ATM Cash Withdrawal,original,0
+T000202,2026-03-30,BigBasket - groceries,Groceries,218.94,Card,EXPENSE,BigBasket,original,0
+T000205,2026-03-31,Uber - transport,Transport,240.94,Card,EXPENSE,Uber,original,0
+T000228,2026-03-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000229,2026-03-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000230,2026-04-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000231,2026-04-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000244,2026-04-03,Swiggy - food & dining,Food & Dining,105.6,Cash,EXPENSE,Swiggy,original,0
+T000246,2026-04-03,Haldiram's - food & dining,Food & Dining,334.53,UPI,EXPENSE,Haldiram's,original,0
+T000272,2026-04-03,Rapido - transport,Transport,238.89,UPI,EXPENSE,Rapido,original,0
+T000704,2026-04-03,Misc cash payment,Uncategorised,180.0,Unknown,EXPENSE,Cash Payment,unresolved,0
+T000239,2026-04-04,College Canteen - food & dining,Food & Dining,105.06,UPI,EXPENSE,College Canteen,original,0
+T000248,2026-04-04,Swiggy - food & dining,Food & Dining,325.53,UPI,EXPENSE,Swiggy,original,0
+T000258,2026-04-04,Local Kirana - groceries,Groceries,171.25,Net Banking,EXPENSE,Local Kirana,inferred_from_merchant,0
+T000282,2026-04-04,Coursera - education,Education,745.68,UPI,EXPENSE,Coursera,original,0
+T000232,2026-04-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000241,2026-04-05,Chai Point - food & dining,Food & Dining,89.93,Cash,EXPENSE,Chai Point,original,0
+T000271,2026-04-05,Auto Rickshaw - transport,Transport,96.66,UPI,EXPENSE,Auto Rickshaw,original,0
+T000278,2026-04-06,Apollo Pharmacy - health,Health,268.08,UPI,EXPENSE,Apollo Pharmacy,original,0
+T000712,2026-04-06,Refund: Local Kirana - groceries,Groceries,-85.62,Net Banking,REFUND,Local Kirana,original,0
+T000233,2026-04-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000251,2026-04-07,College Canteen - food & dining,Food & Dining,290.69,Card,EXPENSE,College Canteen,original,0
+T000263,2026-04-07,Petrol Pump - transport,Transport,240.94,UPI,EXPENSE,Petrol Pump,original,0
+T000268,2026-04-07,Ola - transport,Transport,73.19,Card,EXPENSE,Ola,original,0
+T000284,2026-04-07,MakeMyTrip - travel,Travel,1271.26,Net Banking,EXPENSE,MakeMyTrip,original,0
+T000287,2026-04-08,Barber - miscellaneous,Miscellaneous,122.82,Net Banking,EXPENSE,Barber,original,0
+T000242,2026-04-09,College Canteen - food & dining,Food & Dining,112.48,Unknown,EXPENSE,College Canteen,original,0
+T000261,2026-04-09,Blinkit - groceries,Groceries,489.81,Cash,EXPENSE,Blinkit,original,0
+T000277,2026-04-09,Flipkart - shopping,Shopping,1531.5,Cash,EXPENSE,Flipkart,original,0
+T000289,2026-04-09,Laundry - miscellaneous,Miscellaneous,195.19,Net Banking,EXPENSE,Laundry,original,0
+T000234,2026-04-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000240,2026-04-10,Dominos - food & dining,Food & Dining,114.36,Net Banking,EXPENSE,Dominos,original,0
+T000266,2026-04-10,Uber - transport,Transport,151.01,UPI,EXPENSE,Uber,original,0
+T000274,2026-04-10,Steam Games - entertainment,Entertainment,549.17,Net Banking,EXPENSE,Steam Games,original,0
+T000276,2026-04-10,Flipkart - shopping,Shopping,574.03,Cash,EXPENSE,Flipkart,original,0
+T000235,2026-04-12,Electricity bill,Utilities,550.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000259,2026-04-12,Zepto - groceries,Groceries,523.33,UPI,EXPENSE,Zepto,original,0
+T000264,2026-04-13,Auto Rickshaw - transport,Transport,186.64,Cash,EXPENSE,Auto Rickshaw,original,0
+T000281,2026-04-13,Coursera - education,Education,664.37,Net Banking,EXPENSE,Coursera,original,0
+T000718,2026-04-13,Refund: Blinkit - groceries,Groceries,-489.81,Cash,REFUND,Blinkit,original,0
+T000269,2026-04-14,Uber - transport,Transport,172.23,Net Banking,EXPENSE,Uber,original,0
+T000247,2026-04-16,Zomato - food & dining,Food & Dining,91.42,UPI,EXPENSE,Zomato,original,0
+T000245,2026-04-17,Chai Point - food & dining,Food & Dining,178.92,UPI,EXPENSE,Chai Point,original,0
+T000250,2026-04-17,Zomato - food & dining,Food & Dining,119.5,UPI,EXPENSE,Zomato,original,0
+T000257,2026-04-17,BigBasket - groceries,Groceries,458.14,UPI,EXPENSE,BigBasket,inferred_from_merchant,0
+T000249,2026-04-18,Haldiram's - food & dining,Food & Dining,167.94,Card,EXPENSE,Haldiram's,original,0
+T000256,2026-04-19,Local Kirana - groceries,Groceries,456.52,UPI,EXPENSE,Local Kirana,inferred_from_merchant,0
+T000262,2026-04-19,Zepto - groceries,Groceries,266.79,UPI,EXPENSE,Zepto,original,0
+T000279,2026-04-19,Cult.fit - health,Health,495.49,Card,EXPENSE,Cult.fit,original,0
+T000285,2026-04-20,Mobile Recharge - miscellaneous,Miscellaneous,140.26,Net Banking,EXPENSE,Mobile Recharge,original,0
+T000236,2026-04-21,College Canteen - food & dining,Food & Dining,368.94,UPI,EXPENSE,College Canteen,original,0
+T000265,2026-04-21,Rapido - transport,Transport,148.97,Card,EXPENSE,Rapido,inferred_from_merchant,0
+T000283,2026-04-22,IRCTC - travel,Travel,441.61,UPI,EXPENSE,IRCTC,original,0
+T000253,2026-04-23,College Canteen - food & dining,Food & Dining,344.17,UPI,EXPENSE,College Canteen,original,0
+T000273,2026-04-23,Uber - transport,Transport,206.91,UPI,EXPENSE,Uber,original,0
+T000243,2026-04-24,Haldiram's - food & dining,Food & Dining,286.63,Card,EXPENSE,Haldiram's,original,0
+T000252,2026-04-24,Zomato - food & dining,Food & Dining,270.63,Cash,EXPENSE,Zomato,original,0
+T000238,2026-04-25,Zomato - food & dining,Food & Dining,142.47,UPI,EXPENSE,Zomato,original,0
+T000280,2026-04-25,Coursera - education,Education,396.96,UPI,EXPENSE,Coursera,original,0
+T000267,2026-04-26,Uber - transport,Transport,71.56,Cash,EXPENSE,Uber,original,0
+T000270,2026-04-26,Metro Card Recharge - transport,Transport,162.78,Card,EXPENSE,Metro Card Recharge,original,0
+T000275,2026-04-26,PVR Cinemas - entertainment,Entertainment,584.52,UPI,EXPENSE,PVR Cinemas,original,0
+T000255,2026-04-27,Zepto - groceries,Groceries,314.77,Card,EXPENSE,Zepto,original,0
+T000286,2026-04-28,Barber - miscellaneous,Miscellaneous,163.99,UPI,EXPENSE,Barber,original,0
+T000237,2026-04-29,College Canteen - food & dining,Food & Dining,352.42,UPI,EXPENSE,College Canteen,original,0
+T000260,2026-04-29,BigBasket - groceries,Groceries,348.35,UPI,EXPENSE,BigBasket,original,0
+T000288,2026-04-29,Laundry - miscellaneous,Miscellaneous,157.33,UPI,EXPENSE,Laundry,original,0
+T000254,2026-04-30,Haldiram's - food & dining,Food & Dining,302.04,Cash,EXPENSE,Haldiram's,original,0
+T000290,2026-04-30,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000291,2026-04-30,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000292,2026-05-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000293,2026-05-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000304,2026-05-01,Zomato - food & dining,Food & Dining,471.66,UPI,EXPENSE,Zomato,original,0
+T000328,2026-05-01,Bowling Arena - entertainment,Entertainment,329.77,UPI,EXPENSE,Bowling Arena,inferred_from_merchant,0
+T000339,2026-05-01,Mobile Recharge - miscellaneous,Miscellaneous,209.75,Cash,EXPENSE,Mobile Recharge,original,0
+T000326,2026-05-02,Petrol Pump - transport,Transport,156.89,Cash,EXPENSE,Petrol Pump,original,0
+T000308,2026-05-03,Haldiram's - food & dining,Food & Dining,142.7,Card,EXPENSE,Haldiram's,original,0
+T000333,2026-05-03,City Clinic - health,Health,753.44,Cash,EXPENSE,City Clinic,original,0
+T000294,2026-05-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000319,2026-05-05,BigBasket - groceries,Groceries,503.75,UPI,EXPENSE,BigBasket,original,0
+T000323,2026-05-05,Uber - transport,Transport,261.01,Card,EXPENSE,Uber,original,0
+T000335,2026-05-05,Xerox Shop - education,Education,1352.95,Cash,EXPENSE,Xerox Shop,original,0
+T000320,2026-05-06,Auto Rickshaw - transport,Transport,276.76,UPI,EXPENSE,Auto Rickshaw,original,0
+T000295,2026-05-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000299,2026-05-09,Zomato - food & dining,Food & Dining,297.41,Net Banking,EXPENSE,Zomato,original,0
+T000337,2026-05-09,Barber - miscellaneous,Miscellaneous,415.19,UPI,EXPENSE,Barber,original,0
+T000296,2026-05-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000327,2026-05-10,Ola - transport,Transport,135.55,UPI,EXPENSE,Ola,original,0
+T000312,2026-05-11,College Canteen - food & dining,Food & Dining,425.4,UPI,EXPENSE,College Canteen,original,0
+T000297,2026-05-12,Electricity bill,Utilities,872.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000313,2026-05-12,Chai Point - food & dining,Food & Dining,156.59,UPI,EXPENSE,Chai Point,original,0
+T000301,2026-05-14,College Canteen - food & dining,Food & Dining,159.82,Net Banking,EXPENSE,College Canteen,inferred_from_merchant,0
+T000338,2026-05-14,Mobile Recharge - miscellaneous,Miscellaneous,264.2,Cash,EXPENSE,Mobile Recharge,original,0
+T000298,2026-05-15,Dominos - food & dining,Food & Dining,226.86,UPI,EXPENSE,Dominos,original,0
+T000302,2026-05-15,Zomato - food & dining,Food & Dining,352.97,UPI,EXPENSE,Zomato,original,0
+T000324,2026-05-15,Auto Rickshaw - transport,Transport,332.76,Cash,EXPENSE,Auto Rickshaw,original,0
+T000330,2026-05-15,Steam Games - entertainment,Entertainment,659.85,Cash,EXPENSE,Steam Games,original,0
+T000309,2026-05-16,Dominos - food & dining,Food & Dining,524.79,Cash,EXPENSE,Dominos,original,0
+T000300,2026-05-17,Dominos - food & dining,Food & Dining,331.01,UPI,EXPENSE,Dominos,original,0
+T000334,2026-05-17,Xerox Shop - education,Education,402.31,UPI,EXPENSE,Xerox Shop,original,0
+T000316,2026-05-18,Zepto - groceries,Groceries,608.91,Cash,EXPENSE,Zepto,original,0
+T000321,2026-05-18,Metro Card Recharge - transport,Transport,119.11,UPI,EXPENSE,Metro Card Recharge,original,0
+T000329,2026-05-18,Steam Games - entertainment,Entertainment,310.98,Card,EXPENSE,Steam Games,original,0
+T000322,2026-05-19,Petrol Pump - transport,Transport,211.78,UPI,EXPENSE,Petrol Pump,original,0
+T000305,2026-05-21,College Canteen - food & dining,Food & Dining,547.88,UPI,EXPENSE,College Canteen,original,0
+T000306,2026-05-22,Swiggy - food & dining,Food & Dining,364.95,Net Banking,EXPENSE,Swiggy,original,0
+T000307,2026-05-22,College Canteen - food & dining,Food & Dining,263.79,UPI,EXPENSE,College Canteen,original,0
+T000310,2026-05-23,Chai Point - food & dining,Food & Dining,522.39,UPI,EXPENSE,Chai Point,original,0
+T000336,2026-05-23,MakeMyTrip - travel,Travel,2841.68,Card,EXPENSE,MakeMyTrip,original,0
+T000311,2026-05-25,Swiggy - food & dining,Food & Dining,233.57,UPI,EXPENSE,Swiggy,original,0
+T000325,2026-05-25,Petrol Pump - transport,Transport,208.49,Cash,EXPENSE,Petrol Pump,original,0
+T000314,2026-05-26,BigBasket - groceries,Groceries,790.49,UPI,EXPENSE,BigBasket,inferred_from_merchant,0
+T000331,2026-05-27,Amazon - shopping,Shopping,1379.66,Cash,EXPENSE,Amazon,original,0
+T000332,2026-05-27,Myntra - shopping,Shopping,904.46,Card,EXPENSE,Myntra,original,0
+T000315,2026-05-28,DMart - groceries,Groceries,498.35,UPI,EXPENSE,DMart,original,0
+T000317,2026-05-28,Zepto - groceries,Groceries,378.51,UPI,EXPENSE,Zepto,original,0
+T000318,2026-05-28,DMart - groceries,Groceries,318.51,Card,EXPENSE,DMart,original,0
+T000303,2026-05-31,Swiggy - food & dining,Food & Dining,313.07,Cash,EXPENSE,Swiggy,original,0
+T000340,2026-05-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000341,2026-05-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000343,2026-05-31,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,inferred_from_merchant,0
+T000342,2026-06-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000363,2026-06-01,College Canteen - food & dining,Food & Dining,86.27,Card,EXPENSE,College Canteen,original,0
+T000350,2026-06-02,College Canteen - food & dining,Food & Dining,247.94,UPI,EXPENSE,College Canteen,original,0
+T000353,2026-06-02,College Canteen - food & dining,Food & Dining,262.6,UPI,EXPENSE,College Canteen,original,0
+T000359,2026-06-02,Zomato - food & dining,Food & Dining,232.25,Card,EXPENSE,Zomato,original,0
+T000370,2026-06-02,BigBasket - groceries,Groceries,364.34,UPI,EXPENSE,BigBasket,original,0
+T000344,2026-06-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000381,2026-06-05,Uber - transport,Transport,153.79,Net Banking,EXPENSE,Uber,original,0
+T000348,2026-06-06,Haldiram's - food & dining,Food & Dining,141.1,UPI,EXPENSE,Haldiram's,original,0
+T000351,2026-06-06,Chai Point - food & dining,Food & Dining,176.63,Net Banking,EXPENSE,Chai Point,original,0
+T000362,2026-06-06,Haldiram's - food & dining,Food & Dining,115.14,UPI,EXPENSE,Haldiram's,original,0
+T000368,2026-06-06,Zepto - groceries,Groceries,480.86,UPI,EXPENSE,Zepto,original,0
+T000345,2026-06-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000346,2026-06-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000384,2026-06-10,Petrol Pump - transport,Transport,232.19,Card,EXPENSE,Petrol Pump,original,0
+T000373,2026-06-11,BigBasket - groceries,Groceries,172.1,UPI,EXPENSE,BigBasket,original,0
+T000374,2026-06-11,Local Kirana - groceries,Groceries,162.14,Cash,EXPENSE,Local Kirana,original,0
+T000347,2026-06-12,Electricity bill,Utilities,500.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000385,2026-06-12,Bowling Arena - entertainment,Entertainment,519.6,UPI,EXPENSE,Bowling Arena,original,0
+T000371,2026-06-13,Blinkit - groceries,Groceries,551.5,Unknown,EXPENSE,Blinkit,original,0
+T000395,2026-06-13,IndiGo - travel,Travel,854.16,UPI,EXPENSE,IndiGo,original,0
+T000398,2026-06-13,Gift Shop - miscellaneous,Miscellaneous,206.87,Net Banking,EXPENSE,Gift Shop,original,0
+T000356,2026-06-15,Haldiram's - food & dining,Food & Dining,221.07,UPI,EXPENSE,Haldiram's,original,0
+T000365,2026-06-15,Chai Point - food & dining,Food & Dining,248.54,UPI,EXPENSE,Chai Point,original,0
+T000388,2026-06-15,Flipkart - shopping,Shopping,1062.86,Net Banking,EXPENSE,Flipkart,original,0
+T000392,2026-06-15,Book Depot - education,Education,302.09,UPI,EXPENSE,Book Depot,original,0
+T000391,2026-06-17,Cult.fit - health,Health,311.33,Card,EXPENSE,Cult.fit,original,0
+T000720,2026-06-17,Refund: Blinkit - groceries,Groceries,-551.5,UPI,REFUND,Blinkit,original,0
+T000352,2026-06-18,Swiggy - food & dining,Food & Dining,109.53,UPI,EXPENSE,Swiggy,original,0
+T000354,2026-06-18,Dominos - food & dining,Food & Dining,221.11,Net Banking,EXPENSE,Dominos,original,0
+T000375,2026-06-18,Auto Rickshaw - transport,Transport,100.98,UPI,EXPENSE,Auto Rickshaw,original,0
+T000382,2026-06-18,Rapido - transport,Transport,288.03,UPI,EXPENSE,Rapido,original,0
+T000399,2026-06-18,ATM Cash Withdrawal - miscellaneous,Miscellaneous,240.32,UPI,EXPENSE,ATM Cash Withdrawal,original,0
+T000358,2026-06-19,Dominos - food & dining,Food & Dining,229.78,Cash,EXPENSE,Dominos,original,0
+T000378,2026-06-19,Rapido - transport,Transport,103.41,UPI,EXPENSE,Rapido,original,0
+T000379,2026-06-19,Ola - transport,Transport,225.69,Cash,EXPENSE,Ola,original,0
+T000360,2026-06-20,Dominos - food & dining,Food & Dining,318.86,Net Banking,EXPENSE,Dominos,original,0
+T000369,2026-06-21,Blinkit - groceries,Groceries,529.19,UPI,EXPENSE,Blinkit,original,0
+T000380,2026-06-21,Petrol Pump - transport,Transport,113.89,UPI,EXPENSE,Petrol Pump,original,0
+T000394,2026-06-22,Coursera - education,Education,1037.87,Cash,EXPENSE,Coursera,original,0
+T000705,2026-06-22,Misc cash payment,Uncategorised,520.0,Cash,EXPENSE,Cash Payment,unresolved,0
+T000364,2026-06-24,Haldiram's - food & dining,Food & Dining,285.53,Cash,EXPENSE,Haldiram's,original,0
+T000393,2026-06-24,Book Depot - education,Education,720.48,UPI,EXPENSE,Book Depot,original,0
+T000361,2026-06-25,Haldiram's - food & dining,Food & Dining,189.06,UPI,EXPENSE,Haldiram's,original,0
+T000387,2026-06-25,Amazon - shopping,Shopping,859.27,UPI,EXPENSE,Amazon,original,0
+T000389,2026-06-25,Decathlon - shopping,Shopping,353.91,Cash,EXPENSE,Decathlon,inferred_from_merchant,0
+T000377,2026-06-26,Rapido - transport,Transport,106.59,UPI,EXPENSE,Rapido,original,0
+T000386,2026-06-26,BookMyShow - entertainment,Entertainment,510.7,Net Banking,EXPENSE,BookMyShow,original,0
+T000396,2026-06-26,MakeMyTrip - travel,Travel,976.31,Net Banking,EXPENSE,MakeMyTrip,original,0
+T000400,2026-06-26,Barber - miscellaneous,Miscellaneous,220.15,UPI,EXPENSE,Barber,original,0
+T000357,2026-06-27,Dominos - food & dining,Food & Dining,312.15,UPI,EXPENSE,Dominos,original,0
+T000349,2026-06-28,Chai Point - food & dining,Food & Dining,262.64,Card,EXPENSE,Chai Point,original,0
+T000366,2026-06-28,Swiggy - food & dining,Food & Dining,271.52,Net Banking,EXPENSE,Swiggy,original,0
+T000383,2026-06-28,Ola - transport,Transport,185.04,Net Banking,EXPENSE,Ola,original,0
+T000397,2026-06-28,Barber - miscellaneous,Miscellaneous,89.06,Net Banking,EXPENSE,Barber,original,0
+T000376,2026-06-29,Petrol Pump - transport,Transport,100.78,Cash,EXPENSE,Petrol Pump,original,0
+T000390,2026-06-29,City Clinic - health,Health,299.12,Net Banking,EXPENSE,City Clinic,inferred_from_merchant,0
+T000355,2026-06-30,Chai Point - food & dining,Food & Dining,290.24,Unknown,EXPENSE,Chai Point,original,0
+T000367,2026-06-30,Zomato - food & dining,Food & Dining,136.8,Cash,EXPENSE,Zomato,original,0
+T000372,2026-06-30,DMart - groceries,Groceries,515.72,Net Banking,EXPENSE,DMart,original,0
+T000401,2026-06-30,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000402,2026-06-30,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,inferred_from_merchant,0
+T000403,2026-07-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000404,2026-07-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000423,2026-07-01,Dominos - food & dining,Food & Dining,305.88,UPI,EXPENSE,Dominos,original,0
+T000435,2026-07-01,Rapido - transport,Transport,176.26,UPI,EXPENSE,Rapido,original,0
+T000440,2026-07-01,Rapido - transport,Transport,134.66,UPI,EXPENSE,Rapido,original,0
+T000456,2026-07-01,IRCTC - travel,Travel,854.16,UPI,EXPENSE,IRCTC,original,0
+T000415,2026-07-02,Zomato - food & dining,Food & Dining,245.61,UPI,EXPENSE,Zomato,original,0
+T000427,2026-07-03,Local Kirana - groceries,Groceries,424.11,UPI,EXPENSE,Local Kirana,original,0
+T000458,2026-07-03,Laundry - miscellaneous,Miscellaneous,181.96,Net Banking,EXPENSE,Laundry,original,0
+T000432,2026-07-04,DMart - groceries,Groceries,618.47,UPI,EXPENSE,DMart,original,0
+T000405,2026-07-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000411,2026-07-05,Zomato - food & dining,Food & Dining,139.99,UPI,EXPENSE,Zomato,original,0
+T000421,2026-07-05,Dominos - food & dining,Food & Dining,228.93,UPI,EXPENSE,Dominos,original,0
+T000431,2026-07-05,DMart - groceries,Groceries,187.16,Net Banking,EXPENSE,DMart,original,0
+T000444,2026-07-05,Petrol Pump - transport,Transport,75.56,UPI,EXPENSE,Petrol Pump,inferred_from_merchant,0
+T000446,2026-07-05,Bowling Arena - entertainment,Entertainment,278.24,UPI,EXPENSE,Bowling Arena,original,0
+T000460,2026-07-05,Laundry - miscellaneous,Miscellaneous,176.67,UPI,EXPENSE,Laundry,original,0
+T000461,2026-07-05,Barber - miscellaneous,Miscellaneous,185.03,Net Banking,EXPENSE,Barber,original,0
+T000412,2026-07-06,College Canteen - food & dining,Food & Dining,254.17,UPI,EXPENSE,College Canteen,original,0
+T000420,2026-07-06,Chai Point - food & dining,Food & Dining,279.55,UPI,EXPENSE,Chai Point,original,0
+T000443,2026-07-06,Auto Rickshaw - transport,Transport,168.66,Card,EXPENSE,Auto Rickshaw,original,0
+T000406,2026-07-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000430,2026-07-08,Local Kirana - groceries,Groceries,598.49,Card,EXPENSE,Local Kirana,original,0
+T000457,2026-07-08,RedBus - travel,Travel,1157.43,Cash,EXPENSE,RedBus,original,0
+T000410,2026-07-09,Haldiram's - food & dining,Food & Dining,306.05,UPI,EXPENSE,Haldiram's,original,0
+T000451,2026-07-09,Myntra - shopping,Shopping,466.82,UPI,EXPENSE,Myntra,original,0
+T000407,2026-07-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000409,2026-07-10,Dominos - food & dining,Food & Dining,116.84,UPI,EXPENSE,Dominos,original,0
+T000448,2026-07-10,PVR Cinemas - entertainment,Entertainment,300.54,UPI,EXPENSE,PVR Cinemas,original,0
+T000452,2026-07-11,Decathlon - shopping,Shopping,835.58,UPI,EXPENSE,Decathlon,original,0
+T000408,2026-07-12,Electricity bill,Utilities,743.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000438,2026-07-12,Rapido - transport,Transport,152.54,Cash,EXPENSE,Rapido,original,0
+T000449,2026-07-12,Bowling Arena - entertainment,Entertainment,339.56,UPI,EXPENSE,Bowling Arena,original,0
+T000419,2026-07-13,Dominos - food & dining,Food & Dining,191.69,UPI,EXPENSE,Dominos,original,0
+T000442,2026-07-14,Uber - transport,Transport,90.42,UPI,EXPENSE,Uber,original,0
+T000454,2026-07-14,Udemy - education,Education,986.53,UPI,EXPENSE,Udemy,original,0
+T000439,2026-07-15,Ola - transport,Transport,194.21,Net Banking,EXPENSE,Ola,original,0
+T000437,2026-07-17,Petrol Pump - transport,Transport,72.98,Cash,EXPENSE,Petrol Pump,original,0
+T000450,2026-07-17,Flipkart - shopping,Shopping,946.49,UPI,EXPENSE,Flipkart,original,0
+T000428,2026-07-19,Zepto - groceries,Groceries,623.14,UPI,EXPENSE,Zepto,original,0
+T000433,2026-07-19,Rapido - transport,Transport,200.62,UPI,EXPENSE,Rapido,original,0
+T000413,2026-07-20,Chai Point - food & dining,Food & Dining,336.95,UPI,EXPENSE,Chai Point,original,0
+T000434,2026-07-20,Metro Card Recharge - transport,Transport,184.0,UPI,EXPENSE,Metro Card Recharge,original,0
+T000436,2026-07-20,Rapido - transport,Transport,86.89,UPI,EXPENSE,Rapido,original,0
+T000424,2026-07-21,Chai Point - food & dining,Food & Dining,252.31,Cash,EXPENSE,Chai Point,original,0
+T000426,2026-07-21,Chai Point - food & dining,Food & Dining,254.32,UPI,EXPENSE,Chai Point,original,0
+T000455,2026-07-21,Udemy - education,Education,1105.31,Cash,EXPENSE,Udemy,original,0
+T000459,2026-07-21,Laundry - miscellaneous,Miscellaneous,189.87,Net Banking,EXPENSE,Laundry,original,0
+T000425,2026-07-22,Swiggy - food & dining,Food & Dining,260.92,Net Banking,EXPENSE,Swiggy,original,0
+T000447,2026-07-23,Bowling Arena - entertainment,Entertainment,403.63,UPI,EXPENSE,Bowling Arena,original,0
+T000417,2026-07-24,Haldiram's - food & dining,Food & Dining,188.05,Unknown,EXPENSE,Haldiram's,original,0
+T000422,2026-07-25,Zomato - food & dining,Food & Dining,260.22,Net Banking,EXPENSE,Zomato,original,0
+T000414,2026-07-26,Zomato - food & dining,Food & Dining,112.15,UPI,EXPENSE,Zomato,original,0
+T000441,2026-07-26,Auto Rickshaw - transport,Transport,137.03,Card,EXPENSE,Auto Rickshaw,original,0
+T000416,2026-07-27,Haldiram's - food & dining,Food & Dining,155.23,UPI,EXPENSE,Haldiram's,original,0
+T000418,2026-07-27,Swiggy - food & dining,Food & Dining,227.25,UPI,EXPENSE,Swiggy,original,0
+T000445,2026-07-30,Uber - transport,Transport,97.4,Cash,EXPENSE,Uber,original,0
+T000453,2026-07-30,Cult.fit - health,Health,684.13,UPI,EXPENSE,Cult.fit,original,0
+T000429,2026-07-31,Local Kirana - groceries,Groceries,204.84,Net Banking,EXPENSE,Local Kirana,original,0
+T000462,2026-07-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000463,2026-07-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000464,2026-08-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000465,2026-08-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000479,2026-08-01,Haldiram's - food & dining,Food & Dining,220.4,Cash,EXPENSE,Haldiram's,original,0
+T000489,2026-08-01,Zepto - groceries,Groceries,332.15,Net Banking,EXPENSE,Zepto,original,0
+T000504,2026-08-01,BookMyShow - entertainment,Entertainment,726.83,UPI,EXPENSE,BookMyShow,original,0
+T000470,2026-08-03,Swiggy - food & dining,Food & Dining,363.12,Card,EXPENSE,Swiggy,original,0
+T000484,2026-08-04,Chai Point - food & dining,Food & Dining,107.19,Cash,EXPENSE,Chai Point,original,0
+T000514,2026-08-04,Xerox Shop - education,Education,1405.09,UPI,EXPENSE,Xerox Shop,original,0
+T000466,2026-08-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000486,2026-08-06,Haldiram's - food & dining,Food & Dining,252.07,UPI,EXPENSE,Haldiram's,original,0
+T000491,2026-08-06,BigBasket - groceries,Groceries,774.37,Net Banking,EXPENSE,BigBasket,original,0
+T000498,2026-08-06,Uber - transport,Transport,212.85,Net Banking,EXPENSE,Uber,original,0
+T000499,2026-08-06,Rapido - transport,Transport,59.96,Net Banking,EXPENSE,Rapido,inferred_from_merchant,0
+T000467,2026-08-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000471,2026-08-07,Zomato - food & dining,Food & Dining,183.12,UPI,EXPENSE,Zomato,original,0
+T000482,2026-08-07,Swiggy - food & dining,Food & Dining,206.02,Card,EXPENSE,Swiggy,original,0
+T000473,2026-08-08,Haldiram's - food & dining,Food & Dining,294.71,UPI,EXPENSE,Haldiram's,original,0
+T000497,2026-08-08,Petrol Pump - transport,Transport,139.81,UPI,EXPENSE,Petrol Pump,inferred_from_merchant,0
+T000500,2026-08-08,Rapido - transport,Transport,177.94,Unknown,EXPENSE,Rapido,original,0
+T000506,2026-08-08,Steam Games - entertainment,Entertainment,234.58,Card,EXPENSE,Steam Games,original,0
+T000516,2026-08-08,IndiGo - travel,Travel,952.01,UPI,EXPENSE,IndiGo,original,0
+T000511,2026-08-09,City Clinic - health,Health,293.14,Net Banking,EXPENSE,City Clinic,original,0
+T000468,2026-08-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000474,2026-08-10,Chai Point - food & dining,Food & Dining,224.42,UPI,EXPENSE,Chai Point,original,0
+T000488,2026-08-10,Blinkit - groceries,Groceries,824.33,UPI,EXPENSE,Blinkit,original,0
+T000496,2026-08-10,Uber - transport,Transport,155.39,Card,EXPENSE,Uber,original,0
+T000507,2026-08-10,Croma - shopping,Shopping,724.91,Net Banking,EXPENSE,Croma,original,0
+T000494,2026-08-11,Auto Rickshaw - transport,Transport,158.59,UPI,EXPENSE,Auto Rickshaw,original,0
+T000521,2026-08-11,Gift Shop - miscellaneous,Miscellaneous,170.33,UPI,EXPENSE,Gift Shop,original,0
+T000725,2026-08-11,Refund: Zomato - food & dining,Food & Dining,-183.12,UPI,REFUND,Zomato,original,0
+T000469,2026-08-12,Electricity bill,Utilities,788.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000492,2026-08-13,DMart - groceries,Groceries,604.0,Net Banking,EXPENSE,DMart,original,0
+T000513,2026-08-14,Udemy - education,Education,441.19,UPI,EXPENSE,Udemy,original,0
+T000700,2026-08-14,Laptop - Croma,Shopping,52000.0,Card,EXPENSE,Croma,original,1
+T000476,2026-08-15,College Canteen - food & dining,Food & Dining,360.63,Net Banking,EXPENSE,College Canteen,original,0
+T000477,2026-08-15,College Canteen - food & dining,Food & Dining,276.79,UPI,EXPENSE,College Canteen,inferred_from_merchant,0
+T000502,2026-08-15,Petrol Pump - transport,Transport,201.64,Net Banking,EXPENSE,Petrol Pump,original,0
+T000505,2026-08-15,BookMyShow - entertainment,Entertainment,257.84,Cash,EXPENSE,BookMyShow,original,0
+T000508,2026-08-17,Decathlon - shopping,Shopping,836.96,UPI,EXPENSE,Decathlon,original,0
+T000472,2026-08-19,Zomato - food & dining,Food & Dining,265.9,UPI,EXPENSE,Zomato,original,0
+T000515,2026-08-19,IndiGo - travel,Travel,985.01,Card,EXPENSE,IndiGo,original,0
+T000475,2026-08-20,Dominos - food & dining,Food & Dining,304.08,Cash,EXPENSE,Dominos,original,0
+T000480,2026-08-20,Swiggy - food & dining,Food & Dining,262.61,Net Banking,EXPENSE,Swiggy,original,0
+T000493,2026-08-20,Uber - transport,Transport,179.05,UPI,EXPENSE,Uber,inferred_from_merchant,0
+T000518,2026-08-20,Gift Shop - miscellaneous,Miscellaneous,170.79,UPI,EXPENSE,Gift Shop,original,0
+T000490,2026-08-22,DMart - groceries,Groceries,379.72,Net Banking,EXPENSE,DMart,original,0
+T000512,2026-08-22,1mg - health,Health,314.88,Net Banking,EXPENSE,1mg,original,0
+T000501,2026-08-23,Rapido - transport,Transport,171.32,UPI,EXPENSE,Rapido,original,0
+T000487,2026-08-25,Swiggy - food & dining,Food & Dining,218.21,Card,EXPENSE,Swiggy,original,0
+T000519,2026-08-25,Mobile Recharge - miscellaneous,Miscellaneous,299.43,UPI,EXPENSE,Mobile Recharge,original,0
+T000503,2026-08-26,Rapido - transport,Transport,178.06,Cash,EXPENSE,Rapido,original,0
+T000520,2026-08-26,Gift Shop - miscellaneous,Miscellaneous,79.87,Net Banking,EXPENSE,Gift Shop,original,0
+T000483,2026-08-27,Swiggy - food & dining,Food & Dining,248.73,UPI,EXPENSE,Swiggy,original,0
+T000509,2026-08-28,Decathlon - shopping,Shopping,1029.38,Net Banking,EXPENSE,Decathlon,original,0
+T000478,2026-08-29,Chai Point - food & dining,Food & Dining,251.14,Card,EXPENSE,Chai Point,original,0
+T000485,2026-08-29,Dominos - food & dining,Food & Dining,156.6,UPI,EXPENSE,Dominos,original,0
+T000481,2026-08-30,Zomato - food & dining,Food & Dining,195.04,UPI,EXPENSE,Zomato,original,0
+T000495,2026-08-30,Petrol Pump - transport,Transport,166.15,UPI,EXPENSE,Petrol Pump,inferred_from_merchant,0
+T000510,2026-08-31,Croma - shopping,Shopping,845.98,UPI,EXPENSE,Croma,original,0
+T000517,2026-08-31,Laundry - miscellaneous,Miscellaneous,93.65,UPI,EXPENSE,Laundry,original,0
+T000522,2026-08-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000523,2026-08-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000525,2026-08-31,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000524,2026-09-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000538,2026-09-01,Dominos - food & dining,Food & Dining,106.71,Cash,EXPENSE,Dominos,original,0
+T000553,2026-09-01,Blinkit - groceries,Groceries,327.85,UPI,EXPENSE,Blinkit,original,0
+T000563,2026-09-01,Metro Card Recharge - transport,Transport,103.67,UPI,EXPENSE,Metro Card Recharge,original,0
+T000576,2026-09-02,Stationery Store - education,Education,800.59,UPI,EXPENSE,Stationery Store,original,0
+T000561,2026-09-03,Auto Rickshaw - transport,Transport,168.21,Net Banking,EXPENSE,Auto Rickshaw,original,0
+T000552,2026-09-04,Zepto - groceries,Groceries,402.99,Unknown,EXPENSE,Zepto,original,0
+T000568,2026-09-04,BookMyShow - entertainment,Entertainment,349.71,UPI,EXPENSE,BookMyShow,inferred_from_merchant,0
+T000719,2026-09-04,Refund: Dominos - food & dining,Food & Dining,-53.35,Cash,REFUND,Dominos,original,0
+T000526,2026-09-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000560,2026-09-05,Metro Card Recharge - transport,Transport,189.0,Cash,EXPENSE,Metro Card Recharge,original,0
+T000577,2026-09-05,IRCTC - travel,Travel,1816.88,UPI,EXPENSE,IRCTC,original,0
+T000550,2026-09-06,Zepto - groceries,Groceries,351.96,Cash,EXPENSE,Zepto,original,0
+T000527,2026-09-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000537,2026-09-07,Zomato - food & dining,Food & Dining,150.66,Cash,EXPENSE,Zomato,original,0
+T000571,2026-09-07,Flipkart - shopping,Shopping,998.25,Cash,EXPENSE,Flipkart,inferred_from_merchant,0
+T000535,2026-09-08,Haldiram's - food & dining,Food & Dining,178.27,UPI,EXPENSE,Haldiram's,inferred_from_merchant,0
+T000554,2026-09-08,Blinkit - groceries,Groceries,330.6,UPI,EXPENSE,Blinkit,original,0
+T000556,2026-09-08,Auto Rickshaw - transport,Transport,83.4,Unknown,EXPENSE,Auto Rickshaw,original,0
+T000566,2026-09-08,Ola - transport,Transport,72.01,UPI,EXPENSE,Ola,original,0
+T000706,2026-09-09,Misc cash payment,Uncategorised,240.0,Cash,EXPENSE,Cash Payment,unresolved,0
+T000528,2026-09-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000575,2026-09-10,Xerox Shop - education,Education,1051.95,UPI,EXPENSE,Xerox Shop,original,0
+T000529,2026-09-12,Electricity bill,Utilities,743.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000539,2026-09-13,Haldiram's - food & dining,Food & Dining,199.39,UPI,EXPENSE,Haldiram's,original,0
+T000559,2026-09-15,Petrol Pump - transport,Transport,162.37,UPI,EXPENSE,Petrol Pump,original,0
+T000565,2026-09-15,Ola - transport,Transport,80.64,UPI,EXPENSE,Ola,original,0
+T000567,2026-09-16,PVR Cinemas - entertainment,Entertainment,501.38,Cash,EXPENSE,PVR Cinemas,original,0
+T000536,2026-09-17,Dominos - food & dining,Food & Dining,288.25,Card,EXPENSE,Dominos,original,0
+T000547,2026-09-17,DMart - groceries,Groceries,367.09,Card,EXPENSE,DMart,original,0
+T000548,2026-09-18,Zepto - groceries,Groceries,267.42,UPI,EXPENSE,Zepto,original,0
+T000570,2026-09-18,Croma - shopping,Shopping,1133.17,UPI,EXPENSE,Croma,original,0
+T000542,2026-09-19,College Canteen - food & dining,Food & Dining,168.88,UPI,EXPENSE,College Canteen,original,0
+T000545,2026-09-19,Haldiram's - food & dining,Food & Dining,421.11,Card,EXPENSE,Haldiram's,original,0
+T000551,2026-09-19,Local Kirana - groceries,Groceries,233.69,UPI,EXPENSE,Local Kirana,original,0
+T000562,2026-09-19,Auto Rickshaw - transport,Transport,172.27,Card,EXPENSE,Auto Rickshaw,original,0
+T000573,2026-09-19,Apollo Pharmacy - health,Health,236.81,Card,EXPENSE,Apollo Pharmacy,original,0
+T000530,2026-09-20,College Canteen - food & dining,Food & Dining,255.94,Card,EXPENSE,College Canteen,original,0
+T000569,2026-09-20,PVR Cinemas - entertainment,Entertainment,429.83,UPI,EXPENSE,PVR Cinemas,original,0
+T000578,2026-09-20,Mobile Recharge - miscellaneous,Miscellaneous,319.66,UPI,EXPENSE,Mobile Recharge,original,0
+T000531,2026-09-22,Haldiram's - food & dining,Food & Dining,402.05,UPI,EXPENSE,Haldiram's,original,0
+T000532,2026-09-22,Chai Point - food & dining,Food & Dining,291.41,UPI,EXPENSE,Chai Point,original,0
+T000557,2026-09-22,Petrol Pump - transport,Transport,176.82,UPI,EXPENSE,Petrol Pump,original,0
+T000580,2026-09-22,Mobile Recharge - miscellaneous,Miscellaneous,221.37,UPI,EXPENSE,Mobile Recharge,original,0
+T000541,2026-09-23,Swiggy - food & dining,Food & Dining,188.08,UPI,EXPENSE,Swiggy,original,0
+T000544,2026-09-24,Zomato - food & dining,Food & Dining,267.4,UPI,EXPENSE,Zomato,original,0
+T000558,2026-09-25,Ola - transport,Transport,121.4,UPI,EXPENSE,Ola,original,0
+T000579,2026-09-26,Laundry - miscellaneous,Miscellaneous,275.43,UPI,EXPENSE,Laundry,original,0
+T000543,2026-09-27,Dominos - food & dining,Food & Dining,166.4,Cash,EXPENSE,Dominos,original,0
+T000533,2026-09-28,Chai Point - food & dining,Food & Dining,106.36,UPI,EXPENSE,Chai Point,original,0
+T000564,2026-09-28,Ola - transport,Transport,125.15,UPI,EXPENSE,Ola,original,0
+T000534,2026-09-29,Swiggy - food & dining,Food & Dining,400.14,UPI,EXPENSE,Swiggy,original,0
+T000555,2026-09-29,Uber - transport,Transport,155.27,Cash,EXPENSE,Uber,original,0
+T000572,2026-09-29,Cult.fit - health,Health,374.35,UPI,EXPENSE,Cult.fit,original,0
+T000540,2026-09-30,Dominos - food & dining,Food & Dining,355.99,Net Banking,EXPENSE,Dominos,original,0
+T000546,2026-09-30,College Canteen - food & dining,Food & Dining,248.64,UPI,EXPENSE,College Canteen,original,0
+T000549,2026-09-30,DMart - groceries,Groceries,452.37,UPI,EXPENSE,DMart,original,0
+T000581,2026-09-30,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000582,2026-09-30,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000583,2026-10-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000584,2026-10-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000601,2026-10-02,Chai Point - food & dining,Food & Dining,104.47,Unknown,EXPENSE,Chai Point,original,0
+T000621,2026-10-02,Petrol Pump - transport,Transport,96.01,Net Banking,EXPENSE,Petrol Pump,original,0
+T000624,2026-10-02,Ola - transport,Transport,188.39,Cash,EXPENSE,Ola,original,0
+T000618,2026-10-03,Local Kirana - groceries,Groceries,175.63,UPI,EXPENSE,Local Kirana,inferred_from_merchant,0
+T000613,2026-10-04,Local Kirana - groceries,Groceries,317.0,Cash,EXPENSE,Local Kirana,original,0
+T000585,2026-10-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000632,2026-10-05,Decathlon - shopping,Shopping,1152.41,UPI,EXPENSE,Decathlon,original,0
+T000598,2026-10-06,Chai Point - food & dining,Food & Dining,125.9,UPI,EXPENSE,Chai Point,original,0
+T000709,2026-10-06,Refund: Chai Point - food & dining,Food & Dining,-106.36,UPI,REFUND,Chai Point,original,0
+T000586,2026-10-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000606,2026-10-07,Zomato - food & dining,Food & Dining,203.79,Cash,EXPENSE,Zomato,original,0
+T000616,2026-10-07,Blinkit - groceries,Groceries,186.59,UPI,EXPENSE,Blinkit,original,0
+T000630,2026-10-07,PVR Cinemas - entertainment,Entertainment,544.06,UPI,EXPENSE,PVR Cinemas,original,0
+T000600,2026-10-08,College Canteen - food & dining,Food & Dining,176.81,Net Banking,EXPENSE,College Canteen,original,0
+T000617,2026-10-08,Zepto - groceries,Groceries,524.31,Cash,EXPENSE,Zepto,original,0
+T000628,2026-10-08,Metro Card Recharge - transport,Transport,283.18,Card,EXPENSE,Metro Card Recharge,original,0
+T000637,2026-10-08,Stationery Store - education,Education,1448.69,Card,EXPENSE,Stationery Store,original,0
+T000622,2026-10-09,Ola - transport,Transport,175.59,UPI,EXPENSE,Ola,original,0
+T000626,2026-10-09,Ola - transport,Transport,257.23,UPI,EXPENSE,Ola,original,0
+T000627,2026-10-09,Uber - transport,Transport,258.35,UPI,EXPENSE,Uber,original,0
+T000587,2026-10-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000592,2026-10-10,Chai Point - food & dining,Food & Dining,116.92,UPI,EXPENSE,Chai Point,inferred_from_merchant,0
+T000607,2026-10-10,Zomato - food & dining,Food & Dining,275.12,UPI,EXPENSE,Zomato,original,0
+T000641,2026-10-10,Laundry - miscellaneous,Miscellaneous,269.82,Net Banking,EXPENSE,Laundry,original,0
+T000612,2026-10-11,BigBasket - groceries,Groceries,351.17,UPI,EXPENSE,BigBasket,original,0
+T000620,2026-10-11,Petrol Pump - transport,Transport,282.92,Card,EXPENSE,Petrol Pump,original,0
+T000588,2026-10-12,Electricity bill,Utilities,813.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000589,2026-10-12,Chai Point - food & dining,Food & Dining,212.81,Cash,EXPENSE,Chai Point,original,0
+T000602,2026-10-12,College Canteen - food & dining,Food & Dining,296.49,Card,EXPENSE,College Canteen,original,0
+T000633,2026-10-12,Croma - shopping,Shopping,655.73,Card,EXPENSE,Croma,original,0
+T000603,2026-10-13,Chai Point - food & dining,Food & Dining,244.17,UPI,EXPENSE,Chai Point,original,0
+T000608,2026-10-13,Haldiram's - food & dining,Food & Dining,195.9,UPI,EXPENSE,Haldiram's,original,0
+T000640,2026-10-15,ATM Cash Withdrawal - miscellaneous,Miscellaneous,257.0,Card,EXPENSE,ATM Cash Withdrawal,original,0
+T000642,2026-10-16,Gift Shop - miscellaneous,Miscellaneous,92.97,Card,EXPENSE,Gift Shop,original,0
+T000609,2026-10-17,Zomato - food & dining,Food & Dining,88.2,UPI,EXPENSE,Zomato,original,0
+T000614,2026-10-17,DMart - groceries,Groceries,617.41,UPI,EXPENSE,DMart,original,0
+T000701,2026-10-18,Flight home - Diwali,Travel,14800.0,Card,EXPENSE,IndiGo,original,1
+T000631,2026-10-19,Myntra - shopping,Shopping,1275.5,Cash,EXPENSE,Myntra,original,0
+T000636,2026-10-19,Udemy - education,Education,433.74,UPI,EXPENSE,Udemy,original,0
+T000715,2026-10-20,Refund: DMart - groceries,Groceries,-308.7,UPI,REFUND,DMart,original,0
+T000591,2026-10-21,Zomato - food & dining,Food & Dining,189.14,UPI,EXPENSE,Zomato,original,0
+T000594,2026-10-21,Swiggy - food & dining,Food & Dining,199.49,Card,EXPENSE,Swiggy,original,0
+T000605,2026-10-21,Swiggy - food & dining,Food & Dining,277.0,Net Banking,EXPENSE,Swiggy,original,0
+T000611,2026-10-21,Swiggy - food & dining,Food & Dining,195.74,UPI,EXPENSE,Swiggy,original,0
+T000625,2026-10-21,Ola - transport,Transport,102.17,UPI,EXPENSE,Ola,original,0
+T000710,2026-10-21,Refund: Chai Point - food & dining,Food & Dining,-122.08,UPI,REFUND,Chai Point,original,0
+T000593,2026-10-22,Swiggy - food & dining,Food & Dining,192.57,UPI,EXPENSE,Swiggy,original,0
+T000619,2026-10-22,Blinkit - groceries,Groceries,557.1,UPI,EXPENSE,Blinkit,original,0
+T000638,2026-10-22,MakeMyTrip - travel,Travel,3459.58,UPI,EXPENSE,MakeMyTrip,original,0
+T000590,2026-10-23,Haldiram's - food & dining,Food & Dining,317.68,UPI,EXPENSE,Haldiram's,original,0
+T000596,2026-10-25,Chai Point - food & dining,Food & Dining,246.07,Net Banking,EXPENSE,Chai Point,original,0
+T000604,2026-10-25,Chai Point - food & dining,Food & Dining,242.16,Cash,EXPENSE,Chai Point,original,0
+T000629,2026-10-25,Steam Games - entertainment,Entertainment,609.69,UPI,EXPENSE,Steam Games,original,0
+T000635,2026-10-25,Apollo Pharmacy - health,Health,776.84,Card,EXPENSE,Apollo Pharmacy,original,0
+T000610,2026-10-26,Zomato - food & dining,Food & Dining,172.69,Card,EXPENSE,Zomato,original,0
+T000623,2026-10-26,Uber - transport,Transport,126.79,Card,EXPENSE,Uber,original,0
+T000639,2026-10-26,Laundry - miscellaneous,Miscellaneous,327.75,UPI,EXPENSE,Laundry,original,0
+T000595,2026-10-27,Dominos - food & dining,Food & Dining,256.78,Card,EXPENSE,Dominos,original,0
+T000599,2026-10-27,Dominos - food & dining,Food & Dining,232.63,UPI,EXPENSE,Dominos,original,0
+T000615,2026-10-27,Zepto - groceries,Groceries,233.25,UPI,EXPENSE,Zepto,original,0
+T000634,2026-10-27,Decathlon - shopping,Shopping,1029.61,UPI,EXPENSE,Decathlon,original,0
+T000597,2026-10-31,Chai Point - food & dining,Food & Dining,172.02,UPI,EXPENSE,Chai Point,original,0
+T000643,2026-10-31,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000644,2026-10-31,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000645,2026-11-01,Swiggy - 1st of month,Food & Dining,289.0,UPI,EXPENSE,Swiggy,original,0
+T000646,2026-11-01,Monthly PG rent,Rent,9000.0,UPI,EXPENSE,PG Owner,original,0
+T000675,2026-11-01,Ola - transport,Transport,98.77,Card,EXPENSE,Ola,original,0
+T000653,2026-11-02,Chai Point - food & dining,Food & Dining,100.65,Cash,EXPENSE,Chai Point,original,0
+T000669,2026-11-02,Zepto - groceries,Groceries,465.62,UPI,EXPENSE,Zepto,original,0
+T000707,2026-11-02,Misc cash payment,Uncategorised,410.0,Cash,EXPENSE,Cash Payment,unresolved,0
+T000711,2026-11-02,Refund: Chai Point - food & dining,Food & Dining,-172.02,UPI,REFUND,Chai Point,original,0
+T000654,2026-11-03,Dominos - food & dining,Food & Dining,309.55,UPI,EXPENSE,Dominos,original,0
+T000667,2026-11-03,Local Kirana - groceries,Groceries,668.87,UPI,EXPENSE,Local Kirana,original,0
+T000678,2026-11-03,Rapido - transport,Transport,118.81,Net Banking,EXPENSE,Rapido,original,0
+T000666,2026-11-04,Chai Point - food & dining,Food & Dining,162.38,UPI,EXPENSE,Chai Point,original,0
+T000647,2026-11-05,Netflix subscription,Subscriptions,199.0,Card,EXPENSE,Netflix,original,0
+T000655,2026-11-05,Zomato - food & dining,Food & Dining,183.58,Card,EXPENSE,Zomato,original,0
+T000674,2026-11-05,Rapido - transport,Transport,199.21,UPI,EXPENSE,Rapido,original,0
+T000688,2026-11-05,Croma - shopping,Shopping,3347.51,UPI,EXPENSE,Croma,original,1
+T000695,2026-11-05,Mobile Recharge - miscellaneous,Miscellaneous,156.64,UPI,EXPENSE,Mobile Recharge,original,0
+T000696,2026-11-05,Barber - miscellaneous,Miscellaneous,146.11,UPI,EXPENSE,Barber,original,0
+T000694,2026-11-06,Gift Shop - miscellaneous,Miscellaneous,143.04,UPI,EXPENSE,Gift Shop,original,0
+T000648,2026-11-07,Spotify Premium,Subscriptions,119.0,Card,EXPENSE,Spotify,original,0
+T000662,2026-11-07,Zomato - food & dining,Food & Dining,190.43,UPI,EXPENSE,Zomato,original,0
+T000672,2026-11-07,Uber - transport,Transport,190.07,Cash,EXPENSE,Uber,original,0
+T000657,2026-11-08,Dominos - food & dining,Food & Dining,395.7,UPI,EXPENSE,Dominos,original,0
+T000691,2026-11-08,Udemy - education,Education,319.45,Cash,EXPENSE,Udemy,original,0
+T000684,2026-11-09,PVR Cinemas - entertainment,Entertainment,263.98,Cash,EXPENSE,PVR Cinemas,original,0
+T000649,2026-11-10,Mobile + broadband bill,Utilities,649.0,UPI,EXPENSE,Airtel,original,0
+T000668,2026-11-10,Zepto - groceries,Groceries,526.62,UPI,EXPENSE,Zepto,original,0
+T000656,2026-11-11,Dominos - food & dining,Food & Dining,381.01,Cash,EXPENSE,Dominos,original,0
+T000650,2026-11-12,Electricity bill,Utilities,648.0,Net Banking,EXPENSE,Electricity Board,original,0
+T000661,2026-11-12,Swiggy - food & dining,Food & Dining,355.87,Net Banking,EXPENSE,Swiggy,original,0
+T000652,2026-11-13,Zomato - food & dining,Food & Dining,378.0,UPI,EXPENSE,Zomato,original,0
+T000679,2026-11-13,Uber - transport,Transport,141.72,UPI,EXPENSE,Uber,original,0
+T000693,2026-11-13,MakeMyTrip - travel,Travel,1845.73,Card,EXPENSE,MakeMyTrip,original,0
+T000680,2026-11-14,Metro Card Recharge - transport,Transport,179.92,Card,EXPENSE,Metro Card Recharge,original,0
+T000689,2026-11-14,Apollo Pharmacy - health,Health,706.24,UPI,EXPENSE,Apollo Pharmacy,original,0
+T000663,2026-11-15,Dominos - food & dining,Food & Dining,350.95,Cash,EXPENSE,Dominos,original,0
+T000685,2026-11-15,BookMyShow - entertainment,Entertainment,244.48,Cash,EXPENSE,BookMyShow,original,0
+T000665,2026-11-17,Haldiram's - food & dining,Food & Dining,277.7,UPI,EXPENSE,Haldiram's,original,0
+T000677,2026-11-17,Rapido - transport,Transport,106.71,Cash,EXPENSE,Rapido,original,0
+T000686,2026-11-17,BookMyShow - entertainment,Entertainment,1025.5,UPI,EXPENSE,BookMyShow,original,0
+T000683,2026-11-18,Rapido - transport,Transport,109.17,UPI,EXPENSE,Rapido,original,0
+T000673,2026-11-20,Auto Rickshaw - transport,Transport,168.3,UPI,EXPENSE,Auto Rickshaw,original,0
+T000692,2026-11-20,Coursera - education,Education,900.93,UPI,EXPENSE,Coursera,original,0
+T000708,2026-11-21,Misc cash payment,Uncategorised,150.0,Cash,EXPENSE,Cash Payment,unresolved,0
+T000717,2026-11-21,Refund: Dominos - food & dining,Food & Dining,-175.47,Cash,REFUND,Dominos,original,0
+T000697,2026-11-22,ATM Cash Withdrawal - miscellaneous,Miscellaneous,329.65,UPI,EXPENSE,ATM Cash Withdrawal,original,0
+T000659,2026-11-23,Dominos - food & dining,Food & Dining,239.27,UPI,EXPENSE,Dominos,original,0
+T000660,2026-11-23,College Canteen - food & dining,Food & Dining,361.38,Cash,EXPENSE,College Canteen,original,0
+T000664,2026-11-24,Dominos - food & dining,Food & Dining,101.61,UPI,EXPENSE,Dominos,original,0
+T000681,2026-11-24,Ola - transport,Transport,197.06,UPI,EXPENSE,Ola,original,0
+T000658,2026-11-26,Dominos - food & dining,Food & Dining,387.27,UPI,EXPENSE,Dominos,original,0
+T000671,2026-11-27,DMart - groceries,Groceries,459.53,Net Banking,EXPENSE,DMart,original,0
+T000690,2026-11-27,Udemy - education,Education,634.4,UPI,EXPENSE,Udemy,original,0
+T000651,2026-11-28,Swiggy - food & dining,Food & Dining,268.78,Net Banking,EXPENSE,Swiggy,original,0
+T000724,2026-11-28,Refund: Dominos - food & dining,Food & Dining,-387.27,UPI,REFUND,Dominos,original,0
+T000687,2026-11-29,Croma - shopping,Shopping,1365.28,UPI,EXPENSE,Croma,original,0
+T000670,2026-11-30,Local Kirana - groceries,Groceries,759.58,Net Banking,EXPENSE,Local Kirana,original,0
+T000676,2026-11-30,Metro Card Recharge - transport,Transport,163.4,Card,EXPENSE,Metro Card Recharge,original,0
+T000682,2026-11-30,Rapido - transport,Transport,163.57,Cash,EXPENSE,Rapido,original,0
+T000698,2026-11-30,Zomato - late night order,Food & Dining,312.0,UPI,EXPENSE,Zomato,original,0
+T000699,2026-11-30,Blinkit - month end top up,Groceries,268.0,UPI,EXPENSE,Blinkit,original,0
+T000723,2026-11-30,Refund: Dominos - food & dining,Food & Dining,-50.8,UPI,REFUND,Dominos,original,0

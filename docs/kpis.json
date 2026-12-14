@@ -1,0 +1,207 @@
+{
+  "period": "2025-12-01 to 2026-11-30",
+  "net_spend": 429530.35,
+  "gross_spend": 435009.83,
+  "refunds": -5479.48,
+  "transactions": 723,
+  "avg_monthly_net_spend": 35794.2,
+  "highest_month": [
+    "2026-08",
+    91408.86
+  ],
+  "lowest_month": [
+    "2026-02",
+    19452.71
+  ],
+  "monthly_total_budget": 32000.0,
+  "months_over_total_budget": {
+    "2026-01": 36797.64,
+    "2026-03": 36817.64,
+    "2026-05": 40667.97,
+    "2026-08": 91408.86,
+    "2026-10": 47712.89
+  },
+  "category_net_spend": {
+    "Rent": 108000.0,
+    "Shopping": 83816.04,
+    "Food & Dining": 57272.87,
+    "Travel": 37177.42,
+    "Groceries": 35058.48,
+    "Education": 32682.26,
+    "Transport": 21085.01,
+    "Utilities": 15829.0,
+    "Entertainment": 14872.55,
+    "Miscellaneous": 9935.75,
+    "Health": 8134.97,
+    "Subscriptions": 3816.0,
+    "Uncategorised": 1850.0
+  },
+  "category_share_pct": {
+    "Rent": 25.1,
+    "Shopping": 19.5,
+    "Food & Dining": 13.3,
+    "Travel": 8.7,
+    "Groceries": 8.2,
+    "Education": 7.6,
+    "Transport": 4.9,
+    "Utilities": 3.7,
+    "Entertainment": 3.5,
+    "Miscellaneous": 2.3,
+    "Health": 1.9,
+    "Subscriptions": 0.9,
+    "Uncategorised": 0.4
+  },
+  "budget_breaches_total": 26,
+  "budget_warnings_total": 52,
+  "breaches_by_category": {
+    "Food & Dining": 9,
+    "Groceries": 5,
+    "Shopping": 3,
+    "Rent": 3,
+    "Travel": 2,
+    "Utilities": 2,
+    "Education": 1,
+    "Entertainment": 1
+  },
+  "weekend_share_pct": 31.4,
+  "avg_txn_weekday": 358.16,
+  "avg_txn_weekend": 351.49,
+  "payment_mode_share_pct": {
+    "UPI": 56.7,
+    "Card": 25.2,
+    "Net Banking": 9.1,
+    "Cash": 8.4,
+    "Unknown": 0.6
+  },
+  "top5_merchants": {
+    "PG Owner": 108000.0,
+    "Croma": 61463.45,
+    "IndiGo": 17591.18,
+    "Coursera": 14469.11,
+    "Zomato": 12713.16
+  },
+  "fixed_cost_share_pct": 29.7,
+  "uncategorised_amount": 1850.0,
+  "outlier_total": 79146.51,
+  "net_spend_excl_outliers": 350383.84,
+  "refund_rate_pct_of_gross": 1.26,
+  "worst_breaches": [
+    {
+      "ym": "2026-08",
+      "category_name": "Shopping",
+      "budget_amount": 3000,
+      "spent": 55437.23,
+      "over": 52437.23
+    },
+    {
+      "ym": "2026-10",
+      "category_name": "Travel",
+      "budget_amount": 2500,
+      "spent": 18259.58,
+      "over": 15759.58
+    },
+    {
+      "ym": "2026-03",
+      "category_name": "Education",
+      "budget_amount": 2500,
+      "spent": 12103.8,
+      "over": 9603.8
+    },
+    {
+      "ym": "2026-08",
+      "category_name": "Rent",
+      "budget_amount": 9000,
+      "spent": 18000.0,
+      "over": 9000.0
+    },
+    {
+      "ym": "2026-05",
+      "category_name": "Rent",
+      "budget_amount": 9000,
+      "spent": 18000.0,
+      "over": 9000.0
+    }
+  ],
+  "rent_paid_on_month_end": [
+    "2026-01-31",
+    "2026-05-31",
+    "2026-08-31"
+  ],
+  "adjusted_monthly_spend": {
+    "2025-12": 28006.38,
+    "2026-01": 27797.64,
+    "2026-02": 28452.71,
+    "2026-03": 27818.64,
+    "2026-04": 28174.83,
+    "2026-05": 31667.97,
+    "2026-06": 28613.6,
+    "2026-07": 29214.5,
+    "2026-08": 30408.86,
+    "2026-09": 28814.89,
+    "2026-10": 32912.89,
+    "2026-11": 28500.93
+  },
+  "adjusted_months_over_budget": {
+    "2026-10": 32912.89
+  },
+  "adjusted_avg_monthly": 29198.65,
+  "outlier_rows": [
+    {
+      "full_date": "2026-11-05",
+      "merchant": "Croma",
+      "category_name": "Shopping",
+      "amount": 3347.51
+    },
+    {
+      "full_date": "2026-08-14",
+      "merchant": "Croma",
+      "category_name": "Shopping",
+      "amount": 52000.0
+    },
+    {
+      "full_date": "2026-10-18",
+      "merchant": "IndiGo",
+      "category_name": "Travel",
+      "amount": 14800.0
+    },
+    {
+      "full_date": "2026-03-09",
+      "merchant": "Coursera",
+      "category_name": "Education",
+      "amount": 8999.0
+    }
+  ],
+  "shopping_total": 83816.04,
+  "shopping_laptop_share_pct": 62.0,
+  "shopping_avg_month_excl_outliers": 2372.38,
+  "food_avg_month": 4772.74,
+  "delivery_apps_share_of_food_pct": 42.3,
+  "refunds_by_category": {
+    "Food & Dining": [
+      11,
+      -1708.8
+    ],
+    "Groceries": [
+      5,
+      -1860.85
+    ],
+    "Shopping": [
+      2,
+      -1909.83
+    ]
+  },
+  "category_avg_vs_budget_pct": {
+    "Shopping": 233.0,
+    "Travel": 124.0,
+    "Education": 109.0,
+    "Food & Dining": 106.0,
+    "Rent": 100.0,
+    "Groceries": 97.0,
+    "Utilities": 88.0,
+    "Transport": 88.0,
+    "Miscellaneous": 83.0,
+    "Entertainment": 83.0,
+    "Health": 68.0,
+    "Subscriptions": 64.0
+  }
+}

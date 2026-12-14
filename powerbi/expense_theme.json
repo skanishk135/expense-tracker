@@ -1,0 +1,23 @@
+{
+  "name": "ExpenseTracker",
+  "dataColors": [
+    "#1F3A5F",
+    "#2A9D8F",
+    "#F4A261",
+    "#E63946",
+    "#8D99AE",
+    "#6A4C93",
+    "#4CC9F0",
+    "#90BE6D",
+    "#F9C74F",
+    "#B5838D",
+    "#577590",
+    "#43AA8B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F3A5F",
+  "tableAccent": "#1F3A5F",
+  "good": "#2A9D8F",
+  "neutral": "#F4A261",
+  "bad": "#E63946"
+}

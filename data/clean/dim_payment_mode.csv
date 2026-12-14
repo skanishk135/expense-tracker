@@ -1,0 +1,6 @@
+mode_id,payment_mode
+1,Card
+2,Cash
+3,Net Banking
+4,UPI
+5,Unknown
